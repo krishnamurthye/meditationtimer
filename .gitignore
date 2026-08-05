@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Android / Gradle
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.iml
+.cxx/
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/

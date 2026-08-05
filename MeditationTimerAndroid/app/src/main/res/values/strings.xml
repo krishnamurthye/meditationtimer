@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meditation Timer</string>
+    <string name="title_meditate">Meditate</string>
+    <string name="label_mode">Mode</string>
+    <string name="label_duration">Duration</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_preview">Preview</string>
+    <string name="toggle_sound">Sound</string>
+    <string name="toggle_vibration">Vibration</string>
+    <string name="mode_timed">Timed</string>
+    <string name="mode_open">Open</string>
+    <string name="notification_channel_name">Meditation Session</string>
+    <string name="notification_title">Meditation in progress</string>
+    <string name="notification_text">Tap to return to your session</string>
+</resources>
